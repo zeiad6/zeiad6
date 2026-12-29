@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 206" width="580" height="206" role="img" aria-labelledby="dl-title dl-desc">
+  <title id="dl-title">DeviceLab</title>
+  <desc id="dl-desc">Hardware inspection and diagnostics toolkit with hash-linked SHA-256 evidence chains, 16 locales, and five report formats.</desc>
+  <rect x="0.75" y="0.75" width="578.5" height="204.5" rx="14" fill="#11151C" stroke="#252E3C" stroke-width="1.5"/>
+  <rect x="0" y="20" width="3.5" height="44" rx="1.75" fill="#F07B1D"/>
+
+  <!-- Diagnostic Pulse Motif -->
+  <g transform="translate(502,68)">
+    <rect x="-36" y="-34" width="72" height="68" rx="12" fill="#0B0D11" stroke="#252E3C" stroke-width="1.2"/>
+    <path d="M -26 4 H -14 L -8 -14 L 0 16 L 8 -6 L 14 4 H 26" fill="none" stroke="#F07B1D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-26" cy="4" r="2.2" fill="#34D399"/>
+    <circle cx="26" cy="4" r="2.2" fill="#34D399"/>
+  </g>
+
+  <text x="26" y="34" fill="#FF9A52" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1.1">DIAGNOSTICS · v0.3.0 (LINUX)</text>
+  <text x="26" y="66" fill="#F8FAFC" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="24" font-weight="700">DeviceLab</text>
+  <text x="26" y="96" fill="#94A3B8" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="13.5">Deterministic hardware inspection with SHA-256 evidence</text>
+  <text x="26" y="116" fill="#94A3B8" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="13.5">chains, 16 locales, simulator &amp; PDF/XLSX/HTML reports.</text>
+
+  <line x1="26" y1="140" x2="554" y2="140" stroke="#1E2530" stroke-width="1"/>
+  <g transform="translate(26,158)" font-family="'IBM Plex Mono',monospace" font-size="10.5" fill="#CBD5E1">
+    <rect x="0" y="0" width="54" height="24" rx="4" fill="#0B0D11" stroke="#252E3C"/>
+    <text x="27" y="15.5" text-anchor="middle">Rust</text>
+    <rect x="62" y="0" width="66" height="24" rx="4" fill="#0B0D11" stroke="#252E3C"/>
+    <text x="95" y="15.5" text-anchor="middle">Fluent</text>
+    <rect x="136" y="0" width="76" height="24" rx="4" fill="#0B0D11" stroke="#252E3C"/>
+    <text x="174" y="15.5" text-anchor="middle">SHA-256</text>
+    <rect x="220" y="0" width="84" height="24" rx="4" fill="#0B0D11" stroke="#252E3C"/>
+    <text x="262" y="15.5" text-anchor="middle">Web UI</text>
+    <text x="528" y="15.5" text-anchor="end" fill="#64748B">Apache-2.0</text>
+  </g>
+</svg>
