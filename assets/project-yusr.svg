@@ -1,16 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 206" width="580" height="206" role="img" aria-labelledby="ys-title ys-desc">
   <title id="ys-title">Yusr</title>
-  <desc id="ys-desc">Autonomous offline fund accounting and back-office suite for charities and Awqaf with embedded PostgreSQL 18, local LLM advisor, and SHA-256 ledger.</desc>
+  <desc id="ys-desc">Offline fund accounting suite for charities and Awqaf with animated ledger verification seal.</desc>
+  <style>
+    .check { stroke-dasharray: 24; animation: verify 3.4s ease-in-out infinite; }
+    @keyframes verify {
+      0%,20% { stroke-dashoffset: 24; opacity: 0.4; }
+      55%,85% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.7; }
+    }
+    @media (prefers-reduced-motion: reduce) { .check { animation: none; stroke-dashoffset: 0; } }
+  </style>
   <rect x="0.75" y="0.75" width="578.5" height="204.5" rx="14" fill="#11151C" stroke="#252E3C" stroke-width="1.5"/>
   <rect x="0" y="20" width="3.5" height="44" rx="1.75" fill="#F07B1D"/>
 
-  <!-- Ledger / Hash Seal Motif -->
   <g transform="translate(502,68)">
     <rect x="-36" y="-34" width="72" height="68" rx="12" fill="#0B0D11" stroke="#252E3C" stroke-width="1.2"/>
     <rect x="-22" y="-18" width="44" height="36" rx="4" fill="none" stroke="#303949" stroke-width="1.3"/>
     <line x1="-22" y1="-6" x2="22" y2="-6" stroke="#303949" stroke-width="1.2"/>
     <line x1="-4" y1="-6" x2="-4" y2="18" stroke="#303949" stroke-width="1.2"/>
-    <path d="M 3 5 L 8 10 L 16 1" fill="none" stroke="#F07B1D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="check" d="M 3 5 L 8 10 L 16 1" fill="none" stroke="#F07B1D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
   <text x="26" y="34" fill="#FF9A52" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1.1">FINTECH · v0.2.1 (OFFLINE MSI)</text>
