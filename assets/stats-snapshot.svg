@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">Verified GitHub Account Snapshot</title>
+  <desc id="stats-desc">Static snapshot verified via GitHub API: 20 public repositories, 17 original projects, 3 forks, 11+ verified languages, account active since 2019.</desc>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="14" fill="#0B0D11" stroke="#232A35" stroke-width="1.5"/>
+
+  <!-- Column Dividers -->
+  <line x1="240" y1="24" x2="240" y2="108" stroke="#1E2530" stroke-width="1"/>
+  <line x1="480" y1="24" x2="480" y2="108" stroke="#1E2530" stroke-width="1"/>
+  <line x1="720" y1="24" x2="720" y2="108" stroke="#1E2530" stroke-width="1"/>
+  <line x1="960" y1="24" x2="960" y2="108" stroke="#1E2530" stroke-width="1"/>
+
+  <!-- Metric 1 -->
+  <g transform="translate(120,0)" text-anchor="middle">
+    <text x="0" y="64" fill="#F8FAFC" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="36" font-weight="700">20</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="1.2">PUBLIC REPOS</text>
+    <text x="0" y="106" fill="#64748B" font-family="'IBM Plex Mono',monospace" font-size="10">17 original · 3 forks</text>
+  </g>
+
+  <!-- Metric 2 -->
+  <g transform="translate(360,0)" text-anchor="middle">
+    <text x="0" y="64" fill="#F07B1D" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="36" font-weight="700">Rust</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="1.2">PRIMARY LANGUAGE</text>
+    <text x="0" y="106" fill="#64748B" font-family="'IBM Plex Mono',monospace" font-size="10">Kotlin · TS · C11 · C#</text>
+  </g>
+
+  <!-- Metric 3 -->
+  <g transform="translate(600,0)" text-anchor="middle">
+    <text x="0" y="64" fill="#F8FAFC" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="36" font-weight="700">7+</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="1.2">RELEASED APPS</text>
+    <text x="0" y="106" fill="#64748B" font-family="'IBM Plex Mono',monospace" font-size="10">desktop &amp; Android builds</text>
+  </g>
+
+  <!-- Metric 4 -->
+  <g transform="translate(840,0)" text-anchor="middle">
+    <text x="0" y="64" fill="#F8FAFC" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="36" font-weight="700">2019</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="1.2">GITHUB SINCE</text>
+    <text x="0" y="106" fill="#64748B" font-family="'IBM Plex Mono',monospace" font-size="10">github.com/zeiad6</text>
+  </g>
+
+  <!-- Metric 5 -->
+  <g transform="translate(1080,0)" text-anchor="middle">
+    <text x="0" y="64" fill="#34D399" font-family="'IBM Plex Sans','Segoe UI',sans-serif" font-size="36" font-weight="700">0</text>
+    <text x="0" y="88" fill="#94A3B8" font-family="'IBM Plex Mono',monospace" font-size="11" letter-spacing="1.2">EXTERNAL WIDGETS</text>
+    <text x="0" y="106" fill="#64748B" font-family="'IBM Plex Mono',monospace" font-size="10">repo-hosted SVGs only</text>
+  </g>
+</svg>
