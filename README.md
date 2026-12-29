@@ -26,6 +26,10 @@
   <img src="assets/stats-snapshot.svg" alt="Verified snapshot: 20 public repositories, primary language Rust, 7+ released apps, GitHub since 2019, 0 external widgets" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/contributions-pulse.svg" alt="981 contributions in the last year — 89 active days, 17-day longest streak, peak 55 on 2026-12-26" width="100%" />
+</p>
+
 ---
 
 <a id="projects"></a>
